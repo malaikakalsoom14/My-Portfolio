@@ -21,7 +21,7 @@ function Navbar() {
         <a href="#projects" onClick={() => setMenuOpen(false)}>Projects</a>
         <a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>
 
-        <a href="/MALAIKA_KALSOOM.pdf" className="resume-btn" onClick={() => setMenuOpen(false)}>
+        <a href="/MALAIKA_KALSOOM.pdf" download="Malaika_Kalsoom_CV.pdf" className="resume-btn" onClick={() => setMenuOpen(false)}>
           Resume
         </a>
 

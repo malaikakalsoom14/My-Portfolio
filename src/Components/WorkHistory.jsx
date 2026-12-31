@@ -16,6 +16,24 @@ function WorkHistory() {
 
         <div className="timeline-item">
           <span className="timeline-date">
+            September 2026 - Present
+          </span>
+
+          <h3>
+            UI/UX Designer — Zam Solutions Islamabad
+          </h3>
+
+          <p>
+            Working as a UI/UX Designer, designing modern websites and
+            dashboards for client projects and taking them live. Created
+            new designs and complete rebrands using Figma, Wix, Adobe and
+            AI tools, and handled UI testing to make sure every interface
+            stays clean, consistent and user-friendly on all devices.
+          </p>
+        </div>
+
+        <div className="timeline-item">
+          <span className="timeline-date">
             July 2026 - September 2026
           </span>
 
@@ -52,7 +70,7 @@ function WorkHistory() {
 
         <div className="timeline-item">
           <span className="timeline-date">
-            Feb 2025 - March 2026
+            Feb 2025 - Feb 2026
           </span>
 
           <h3>
@@ -68,7 +86,7 @@ function WorkHistory() {
 
         <div className="timeline-item">
           <span className="timeline-date">
-            Feb 2024 - Jan 2026
+            Feb 2023 - Jan 2025
           </span>
 
           <h3>

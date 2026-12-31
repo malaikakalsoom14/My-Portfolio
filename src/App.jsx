@@ -6,6 +6,8 @@ import Skills from "./Components/Skills";
 import Projects from "./Components/Projects";
 import Contact from "./Components/Contact";
 import "./media.css";
+import "./work.css";
+import "./footer.css";
 
 function App() {
   return (

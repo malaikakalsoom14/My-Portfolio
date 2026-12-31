@@ -26,7 +26,7 @@ function About() {
           I enjoy transforming ideas into clean and interactive
           web interfaces using modern frontend technologies.
  </p>
-<a href="/MALAIKA_KALSOOM.pdf" download>
+<a href="/MALAIKA_KALSOOM.pdf" download="Malaika_Kalsoom_CV.pdf">
 
     Resume
 </a>
